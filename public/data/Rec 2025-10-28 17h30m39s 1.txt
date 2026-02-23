@@ -1,0 +1,12 @@
+{
+    "timestamp": "2025-10-28T17:30:39",
+    "filename": "Rec 2025-10-28 17h30m39s 1.wav",
+    "dbfs_level": -17.2548828125,
+    "rms_energy": 0.13716895878314972,
+    "dominant_frequency": 56.06666666666667,
+    "spectral_centroid": 1900.5685893233576,
+    "spectral_rolloff": 4010.4012354823417,
+    "zero_crossing_rate": 0.026019088915101327,
+    "duration": 180.0,
+    "sample_rate": 48000
+}
